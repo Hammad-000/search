@@ -33,7 +33,6 @@ function searchItems() {
     resultDiv.innerHTML = `<p class="text-center text-gray-100">No results found</p>`;
   }
 
-  // Optional: hide the card when searching again
   document.getElementById("fruitCard").classList.add("hidden");
 }
 
